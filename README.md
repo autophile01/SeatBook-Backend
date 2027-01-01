@@ -1,6 +1,6 @@
-# SeatBook Backend - Movie Seat Booking API
+# SeatBook Backend
 
-SeatBook is a Spring Boot REST API for booking movie show seats. It focuses on the hard part of ticketing: many users trying to book the same seat at the same time, and clients retrying the same request.
+A Spring Boot REST API for movie seat booking that safely handles concurrent bookings, preventing double booking with pessimistic locking. It uses idempotency keys for safe retries and supports temporary seat holds. Built with Java 17, Spring Security (JWT), PostgreSQL and Flyway.
 
 ## Highlights
 
